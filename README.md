@@ -31,7 +31,7 @@
 
 - **You see every change first.** Each edit arrives as a real diff, and waits for your yes.
 - **Your secret files stay shut.** Its file tools cannot open `.env`, private keys or `~/.ssh`, at any setting.
-- **It plans, searches and remembers.** Nine tools, a plan mode, undo, sessions you can resume, MCP servers you trust.
+- **It plans, searches and remembers.** Twelve tools, a plan mode, undo, sessions you can resume, MCP servers you trust.
 - **Nobody is listening.** No telemetry. MIT licensed, every line in the open.
 
 **Status:** in development. Everything works today against a scripted model; the first runs
