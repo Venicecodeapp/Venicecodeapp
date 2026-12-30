@@ -37,6 +37,7 @@
 **Status:** in development. Everything works today against a scripted model; the first runs
 against the live Venice API are next.
 
+[How to contribute](https://github.com/Venicecodeapp/venicode/blob/main/CONTRIBUTING.md) &nbsp;·&nbsp;
 [Report a security problem](https://github.com/Venicecodeapp/venicode/security/advisories/new)
 
 <sub>An independent open-source project. Not made by, endorsed by or affiliated with Venice.ai.</sub>
